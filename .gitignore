@@ -1,0 +1,26 @@
+﻿# Python / envs
+venv/
+*/venv/
+backend/venv/
+training/venv/
+
+# bytecode
+*.pyc
+__pycache__/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Model weights, runs
+runs/
+*.pt
+models/
+
+# Datasets
+training/datasets/
+
+# Logs
+*.log
